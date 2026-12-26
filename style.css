@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #080808;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #ff3030;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff3030;
+}
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+    linear-gradient(90deg, #080808 10%, #080808aa 60%, #08080844),
+    url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #ff3030;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff3030;
+}
+
+.hero-content p {
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #ff3030;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #cc1717;
+}
+
+.bikes-section, .compare-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-desc, .compare-section p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+#search {
+    width: min(100%, 500px);
+    padding: 15px;
+    border: 1px solid #444;
+    background: #202020;
+    color: white;
+    border-radius: 6px;
+    margin-bottom: 35px;
+}
+
+.bike-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+
+.bike-card {
+    background: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.bike-card:hover {
+    transform: translateY(-6px);
+    border-color: #ff3030;
+}
+
+.bike-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.bike-info {
+    padding: 20px;
+}
+
+.bike-info h3 {
+    margin-bottom: 12px;
+}
+
+.bike-info p {
+    color: #bbb;
+    font-size: 14px;
+    margin: 9px 0;
+}
+
+.bike-info strong {
+    color: #ff4444;
+}
+
+.bike-info button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #ff3030;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bike-info button:hover {
+    background: #cc1717;
+}
+
+#comparison {
+    overflow-x: auto;
+}
+
+.compare-table {
+    width: 100%;
+    min-width: 480px;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+.compare-table th, .compare-table td {
+    padding: 16px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+.compare-table th {
+    background: #ff3030;
+}
+
+.compare-table td {
+    background: #202020;
+}
+
+.about {
+    text-align: center;
+    padding: 65px 10%;
+    background: #1a1a1a;
+}
+
+.about p {
+    color: #bbb;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+footer {
+    background: #080808;
+    padding: 25px;
+    text-align: center;
+    color: #888;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .bikes-section, .compare-section {
+        padding: 50px 6%;
+    }
+}
+
